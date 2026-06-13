@@ -1,0 +1,636 @@
+/* =========================
+   ACMS AESTHETIC THEME
+========================= */
+
+:root{
+
+    --primary:#4F46E5;
+    --secondary:#7C3AED;
+    --accent:#8B5CF6;
+
+    --pink:#FCE7F3;
+    --peach:#FFEDD5;
+    --sky:#E0F2FE;
+    --lavender:#F3EEFF;
+
+    --approved:#16A34A;
+    --rejected:#DC2626;
+    --pending:#D97706;
+
+    --text:#334155;
+
+    --bg1:#F8F7FF;
+    --bg2:#F3EEFF;
+    --bg3:#EEF5FF;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--bg1),
+        var(--bg2),
+        var(--bg3)
+    );
+
+    min-height:100vh;
+
+    position:relative;
+
+    overflow-x:hidden;
+}
+
+/* Pink Glow */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    top:-120px;
+    left:-120px;
+
+    width:350px;
+    height:350px;
+
+    background:var(--pink);
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    z-index:-1;
+}
+
+/* Blue Glow */
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    right:-120px;
+    bottom:-120px;
+
+    width:350px;
+    height:350px;
+
+    background:var(--sky);
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    z-index:-1;
+}
+
+/* =========================
+   PAGE CARD
+========================= */
+
+.page-card{
+
+    border:none;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,0.88);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 20px 60px rgba(79,70,229,0.12);
+
+    overflow:hidden;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.page-title{
+    color:var(--primary);
+    font-weight:800;
+}
+
+.hero-title{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    color:#312E81;
+}
+
+.hero-subtitle{
+
+    color:#64748B;
+
+    font-size:1.1rem;
+}
+
+/* =========================
+   REGISTRATION HEADER
+========================= */
+
+.register-header{
+
+    margin:-24px -24px 30px -24px;
+
+    padding:35px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #4F46E5,
+        #7C3AED,
+        #A78BFA
+    );
+
+    border-radius:
+    30px 30px 25px 25px;
+}
+
+/* =========================
+   LOGIN / PORTAL CARDS
+========================= */
+
+.portal-card{
+
+    border:none;
+
+    border-radius:24px;
+
+    transition:0.35s ease;
+
+    overflow:hidden;
+
+    background:
+    rgba(255,255,255,0.95);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.06);
+}
+
+.portal-card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 40px rgba(79,70,229,0.18);
+}
+
+/* =========================
+   ICONS
+========================= */
+
+.icon-circle{
+
+    width:80px;
+    height:80px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+}
+
+.student-icon{
+
+    background:
+    linear-gradient(
+    135deg,
+    #7C3AED,
+    #A78BFA
+    );
+}
+
+.faculty-icon{
+
+    background:
+    linear-gradient(
+    135deg,
+    #4F46E5,
+    #60A5FA
+    );
+}
+
+.admin-icon{
+
+    background:
+    linear-gradient(
+    135deg,
+    #FB7185,
+    #FDBA74
+    );
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.form-control,
+.form-select{
+    background:#FFFFFF;
+
+    border:2px solid #DDD6FE;
+
+    border-radius:14px;
+
+    padding:12px;
+
+    transition:0.3s;
+}
+.form-control:hover,
+.form-select:hover{
+
+    border-color:#C4B5FD;
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#C4B5FD;
+
+    box-shadow:
+    0 0 0 4px rgba(
+    196,
+    181,
+    253,
+    0.25
+    );
+    outline:none;
+}
+
+/* =========================
+   SUBJECT BOX
+========================= */
+
+.subject-box{
+
+    background:#FAF8FF;
+
+    border:2px dashed #D8B4FE;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    min-height:120px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary-custom{
+
+    background:
+    linear-gradient(
+        135deg,
+        #4F46E5,
+        #7C3AED
+    );
+
+    border:none;
+
+    color:white;
+
+    border-radius:14px;
+
+    padding:12px 24px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.btn-primary-custom:hover{
+
+    color:white;
+
+    transform:
+    translateY(-2px);
+
+    box-shadow:
+    0 12px 25px rgba(
+    124,
+    58,
+    237,
+    0.30
+    );
+}
+
+.btn-soft{
+
+    background:var(--pink);
+
+    color:#7C3AED;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:12px 24px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    margin-left:10px;
+}
+
+.btn-soft:hover{
+
+    background:#FBCFE8;
+
+    color:#7C3AED;
+}
+
+/* =========================
+   STATUS COLORS
+========================= */
+
+.status-approved{
+
+    background:#DCFCE7;
+
+    color:var(--approved);
+}
+
+.status-rejected{
+
+    background:#FEE2E2;
+
+    color:var(--rejected);
+}
+
+.status-review{
+
+    background:#FEF3C7;
+
+    color:var(--pending);
+}
+
+/* =========================
+   SMALL CARDS
+========================= */
+
+.stats-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .hero-title{
+
+        font-size:2rem;
+    }
+
+    .register-header{
+
+        padding:25px;
+    }
+
+    .btn-soft{
+
+        display:block;
+
+        margin-top:10px;
+
+        margin-left:0;
+    }
+}
+/* =========================
+   STUDENT DASHBOARD LAYOUT
+========================= */
+
+.dashboard-wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+.student-sidebar{
+    width:260px;
+    min-height:100vh;
+    padding:25px;
+    background:linear-gradient(180deg,#4F46E5,#7C3AED);
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+}
+
+.sidebar-brand{
+    margin-bottom:35px;
+}
+
+.sidebar-brand h4{
+    font-weight:800;
+    margin-bottom:0;
+}
+
+.sidebar-brand p{
+    font-size:14px;
+    opacity:0.8;
+}
+
+.sidebar-link{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:13px 15px;
+    border-radius:14px;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+.sidebar-link:hover{
+    background:rgba(255,255,255,0.18);
+    color:white;
+    transform:translateX(5px);
+}
+
+.logout-link{
+    margin-top:30px;
+    background:rgba(255,255,255,0.15);
+}
+
+.dashboard-content{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    padding:35px;
+}
+
+.welcome-card{
+    background:linear-gradient(135deg,#FCE7F3,#F3EEFF,#E0F2FE);
+    border:none;
+    border-radius:28px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(79,70,229,0.12);
+}
+
+.info-card{
+    background:white;
+    border:none;
+    border-radius:22px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+}
+
+@media(max-width:768px){
+    .student-sidebar{
+        position:relative;
+        width:100%;
+        min-height:auto;
+    }
+
+    .dashboard-wrapper{
+        display:block;
+    }
+
+    .dashboard-content{
+        margin-left:0;
+        width:100%;
+        padding:20px;
+    }
+}
+/* =========================
+   APPROVAL BUTTONS
+========================= */
+
+.approve-btn{
+
+    width:48px;
+    height:48px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#DCFCE7;
+
+    color:#16A34A;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.approve-btn:hover{
+
+    background:#16A34A;
+
+    color:white;
+
+    transform:scale(1.05);
+}
+
+.reject-btn{
+
+    width:48px;
+    height:48px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.reject-btn:hover{
+
+    background:#DC2626;
+
+    color:white;
+
+    transform:scale(1.05);
+}
+/* Status Bubble Badges */
+
+.status-approved,
+.status-rejected,
+.status-review{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+
+    padding:8px 14px;
+    border-radius:999px;
+
+    font-size:14px;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+.status-approved{
+    background:#DCFCE7;
+    color:#15803D;
+}
+
+.status-approved::before{
+    content:"✔";
+}
+
+.status-rejected{
+    background:#FEE2E2;
+    color:#DC2626;
+}
+
+.status-rejected::before{
+    content:"✖";
+}
+
+.status-review{
+    background:#FEF3C7;
+    color:#D97706;
+}
+
+.status-review::before{
+    content:"●";
+}
